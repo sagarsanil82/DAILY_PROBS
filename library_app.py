@@ -1,5 +1,5 @@
 ########### Menu #########
-from library_manager import add_book,add_member,borrow_book,return_book,show_books,show_members
+from library_manager import add_book,add_member,borrow_book,return_book,show_books,show_members,load_book,save_details
 
 print("Welcome to Library")
 
@@ -16,6 +16,7 @@ def display_menu():
 
 
 def menu():
+    load_book()
     while True:
         display_menu()
         try:
@@ -48,4 +49,4 @@ def menu():
             print("Invalid option")         
 
 if __name__=="__main__":
-    menu()   
+    menu()
